@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { useState } from 'react'
 import { useQuery, useMutation } from '@tanstack/react-query'
-import { getProducts, previewInvoice, type Product, type Currency, type PreviewInvoiceResponse } from '#/lib/api'
+import { getProducts, previewInvoice, type Currency } from '#/lib/api'
 import { Trash2, Plus, ShoppingCart } from 'lucide-react'
 
 export const Route = createFileRoute('/')({

@@ -1,4 +1,9 @@
+import type { Product, PreviewInvoiceRequest, PreviewInvoiceResponse, ValidationError, SupportedCurrency } from './types';
+
 const API_BASE = "http://localhost:8000/api";
+
+export type { Product, PreviewInvoiceRequest, PreviewInvoiceResponse, ValidationError };
+export type Currency = SupportedCurrency;
 
 export async function getProducts(): Promise<Product[]> {
   const res = await fetch(`${API_BASE}/products`);
